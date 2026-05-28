@@ -1,0 +1,5 @@
+Difficulty,Population_Size,Time_Elapsed_s,Generations
+Easy,1000,2.28,1
+Easy,200,0.77,4
+Medium,500,10.81,41
+Medium,1000,40.11,87
